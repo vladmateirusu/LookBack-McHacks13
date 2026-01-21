@@ -1,0 +1,756 @@
+[2026-01-18 03:50:05] [INFO] === LinkedIn Profile Image Scraper Started ===
+[2026-01-18 03:50:05] [INFO] Input: data/linkedin_profiles.csv
+[2026-01-18 03:50:05] [INFO] Output: data/updated_linkedin_profiles.csv
+[2026-01-18 03:50:05] [INFO] Save interval: every 5 profiles
+[2026-01-18 03:50:09] [INFO] Starting initial login...
+[2026-01-18 03:50:09] [ERROR] Unexpected error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.60)
+Stacktrace:
+0   undetected_chromedriver             0x00000001034dd068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001034d3d1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000102ef4ccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000102ec95f0 undetected_chromedriver + 259568
+4   undetected_chromedriver             0x0000000102f74918 undetected_chromedriver + 960792
+5   undetected_chromedriver             0x0000000102f93d48 undetected_chromedriver + 1088840
+6   undetected_chromedriver             0x0000000102f38fb7 undetected_chromedriver + 716727
+7   undetected_chromedriver             0x0000000102f39c81 undetected_chromedriver + 720001
+8   undetected_chromedriver             0x000000010349a011 undetected_chromedriver + 6357009
+9   undetected_chromedriver             0x000000010349e460 undetected_chromedriver + 6374496
+10  undetected_chromedriver             0x0000000103475023 undetected_chromedriver + 6205475
+11  undetected_chromedriver             0x000000010349eed5 undetected_chromedriver + 6377173
+12  undetected_chromedriver             0x0000000103463f01 undetected_chromedriver + 6135553
+13  undetected_chromedriver             0x00000001034c0a98 undetected_chromedriver + 6515352
+14  undetected_chromedriver             0x00000001034c0c53 undetected_chromedriver + 6515795
+15  undetected_chromedriver             0x00000001034d391c undetected_chromedriver + 6592796
+16  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 03:50:09] [INFO] Total resets performed: 0
+[2026-01-18 03:50:09] [INFO] Closing browser...
+[2026-01-18 03:50:09] [INFO] === Scraper Finished ===
+[2026-01-18 03:50:12] [INFO] === LinkedIn Profile Image Scraper Started ===
+[2026-01-18 03:50:12] [INFO] Input: data/linkedin_profiles.csv
+[2026-01-18 03:50:12] [INFO] Output: data/updated_linkedin_profiles.csv
+[2026-01-18 03:50:12] [INFO] Save interval: every 5 profiles
+[2026-01-18 03:50:15] [INFO] Starting initial login...
+[2026-01-18 03:50:25] [SUCCESS] Login successful
+[2026-01-18 03:50:25] [INFO] Loaded 1604 profiles to process
+[2026-01-18 03:50:25] [INFO] [1/1604] Processing: Riya Sharma
+[2026-01-18 03:50:25] [INFO] Navigating to profile: Riya Sharma
+[2026-01-18 03:50:31] [INFO] Scrolled 233px to trigger lazy-load
+[2026-01-18 03:50:31] [SUCCESS] Successfully scraped image for Riya Sharma
+[2026-01-18 03:50:34] [INFO] [2/1604] Processing: Olivia Diamantopoulos
+[2026-01-18 03:50:34] [INFO] Navigating to profile: Olivia Diamantopoulos
+[2026-01-18 03:50:40] [INFO] Scrolled 265px to trigger lazy-load
+[2026-01-18 03:50:40] [SUCCESS] Successfully scraped image for Olivia Diamantopoulos
+[2026-01-18 03:50:43] [INFO] [3/1604] Processing: Marilena Sahlas-Roy
+[2026-01-18 03:50:43] [INFO] Navigating to profile: Marilena Sahlas-Roy
+[2026-01-18 03:50:49] [INFO] Scrolled 279px to trigger lazy-load
+[2026-01-18 03:50:49] [SUCCESS] Successfully scraped image for Marilena Sahlas-Roy
+[2026-01-18 03:50:52] [INFO] [4/1604] Processing: Cyrus Fung
+[2026-01-18 03:50:52] [INFO] Navigating to profile: Cyrus Fung
+[2026-01-18 03:50:56] [INFO] Scrolled 246px to trigger lazy-load
+[2026-01-18 03:50:56] [SUCCESS] Successfully scraped image for Cyrus Fung
+[2026-01-18 03:50:59] [INFO] [5/1604] Processing: Rama El Kebbi
+[2026-01-18 03:50:59] [INFO] Navigating to profile: Rama El Kebbi
+[2026-01-18 03:51:04] [INFO] Scrolled 211px to trigger lazy-load
+[2026-01-18 03:51:04] [SUCCESS] Successfully scraped image for Rama El Kebbi
+[2026-01-18 03:51:04] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:51:07] [INFO] [6/1604] Processing: Kelly Zhong
+[2026-01-18 03:51:07] [INFO] Navigating to profile: Kelly Zhong
+[2026-01-18 03:51:11] [INFO] Scrolled 346px to trigger lazy-load
+[2026-01-18 03:51:11] [SUCCESS] Successfully scraped image for Kelly Zhong
+[2026-01-18 03:51:15] [INFO] [7/1604] Processing: Maryam Jabbari
+[2026-01-18 03:51:15] [INFO] Navigating to profile: Maryam Jabbari
+[2026-01-18 03:51:21] [INFO] Scrolled 268px to trigger lazy-load
+[2026-01-18 03:51:21] [SUCCESS] Successfully scraped image for Maryam Jabbari
+[2026-01-18 03:51:25] [INFO] [8/1604] Processing: Isabella Tortolano
+[2026-01-18 03:51:25] [INFO] Navigating to profile: Isabella Tortolano
+[2026-01-18 03:51:30] [INFO] Scrolled 383px to trigger lazy-load
+[2026-01-18 03:51:30] [SUCCESS] Successfully scraped image for Isabella Tortolano
+[2026-01-18 03:51:34] [INFO] [9/1604] Processing: Setareh Manavi-Nameq
+[2026-01-18 03:51:34] [INFO] Navigating to profile: Setareh Manavi-Nameq
+[2026-01-18 03:51:40] [INFO] Scrolled 225px to trigger lazy-load
+[2026-01-18 03:51:40] [SUCCESS] Successfully scraped image for Setareh Manavi-Nameq
+[2026-01-18 03:51:43] [INFO] [10/1604] Processing: Raffaele Calabrese
+[2026-01-18 03:51:43] [INFO] Navigating to profile: Raffaele Calabrese
+[2026-01-18 03:51:49] [INFO] Scrolled 273px to trigger lazy-load
+[2026-01-18 03:51:49] [SUCCESS] Successfully scraped image for Raffaele Calabrese
+[2026-01-18 03:51:49] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:51:51] [INFO] [11/1604] Processing: Catherine C.
+[2026-01-18 03:51:51] [INFO] Navigating to profile: Catherine C.
+[2026-01-18 03:51:57] [INFO] Scrolled 271px to trigger lazy-load
+[2026-01-18 03:51:57] [SUCCESS] Successfully scraped image for Catherine C.
+[2026-01-18 03:52:00] [INFO] [12/1604] Processing: Zayden Kung'u
+[2026-01-18 03:52:00] [INFO] Navigating to profile: Zayden Kung'u
+[2026-01-18 03:52:04] [INFO] Scrolled 303px to trigger lazy-load
+[2026-01-18 03:52:04] [SUCCESS] Successfully scraped image for Zayden Kung'u
+[2026-01-18 03:52:07] [INFO] [13/1604] Processing: Livia Poliquin
+[2026-01-18 03:52:07] [INFO] Navigating to profile: Livia Poliquin
+[2026-01-18 03:52:12] [INFO] Scrolled 344px to trigger lazy-load
+[2026-01-18 03:52:12] [SUCCESS] Successfully scraped image for Livia Poliquin
+[2026-01-18 03:52:16] [INFO] [14/1604] Processing: Sofia Cauchy
+[2026-01-18 03:52:16] [INFO] Navigating to profile: Sofia Cauchy
+[2026-01-18 03:52:21] [INFO] Scrolled 365px to trigger lazy-load
+[2026-01-18 03:52:21] [SUCCESS] Successfully scraped image for Sofia Cauchy
+[2026-01-18 03:52:24] [INFO] [15/1604] Processing: Louis Landreau
+[2026-01-18 03:52:24] [INFO] Navigating to profile: Louis Landreau
+[2026-01-18 03:52:30] [INFO] Scrolled 293px to trigger lazy-load
+[2026-01-18 03:52:30] [SUCCESS] Successfully scraped image for Louis Landreau
+[2026-01-18 03:52:30] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:52:33] [INFO] [16/1604] Processing: Patrice Légaré
+[2026-01-18 03:52:33] [INFO] Navigating to profile: Patrice Légaré
+[2026-01-18 03:52:39] [INFO] Scrolled 271px to trigger lazy-load
+[2026-01-18 03:52:39] [SUCCESS] Successfully scraped image for Patrice Légaré
+[2026-01-18 03:52:42] [INFO] [17/1604] Processing: Angelica Tiseo
+[2026-01-18 03:52:42] [INFO] Navigating to profile: Angelica Tiseo
+[2026-01-18 03:52:47] [INFO] Scrolled 376px to trigger lazy-load
+[2026-01-18 03:52:47] [SUCCESS] Successfully scraped image for Angelica Tiseo
+[2026-01-18 03:52:49] [INFO] [18/1604] Processing: Léo Dansereau
+[2026-01-18 03:52:49] [INFO] Navigating to profile: Léo Dansereau
+[2026-01-18 03:52:55] [INFO] Scrolled 245px to trigger lazy-load
+[2026-01-18 03:52:55] [SUCCESS] Successfully scraped image for Léo Dansereau
+[2026-01-18 03:52:59] [INFO] [19/1604] Processing: Alessia Rossi
+[2026-01-18 03:52:59] [INFO] Navigating to profile: Alessia Rossi
+[2026-01-18 03:53:05] [INFO] Scrolled 282px to trigger lazy-load
+[2026-01-18 03:53:05] [SUCCESS] Successfully scraped image for Alessia Rossi
+[2026-01-18 03:53:08] [INFO] [20/1604] Processing: Olivia Wood
+[2026-01-18 03:53:08] [INFO] Navigating to profile: Olivia Wood
+[2026-01-18 03:53:14] [INFO] Scrolled 210px to trigger lazy-load
+[2026-01-18 03:53:14] [SUCCESS] Successfully scraped image for Olivia Wood
+[2026-01-18 03:53:14] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:53:16] [INFO] [21/1604] Processing: Ludovic Lim Ah Tock
+[2026-01-18 03:53:16] [INFO] Navigating to profile: Ludovic Lim Ah Tock
+[2026-01-18 03:53:22] [INFO] Scrolled 302px to trigger lazy-load
+[2026-01-18 03:53:22] [SUCCESS] Successfully scraped image for Ludovic Lim Ah Tock
+[2026-01-18 03:53:25] [INFO] [22/1604] Processing: Eddy Mashal
+[2026-01-18 03:53:25] [INFO] Navigating to profile: Eddy Mashal
+[2026-01-18 03:53:29] [INFO] Scrolled 240px to trigger lazy-load
+[2026-01-18 03:53:29] [SUCCESS] Successfully scraped image for Eddy Mashal
+[2026-01-18 03:53:33] [INFO] [23/1604] Processing: Jana Shokr
+[2026-01-18 03:53:33] [INFO] Navigating to profile: Jana Shokr
+[2026-01-18 03:53:39] [INFO] Scrolled 325px to trigger lazy-load
+[2026-01-18 03:53:39] [SUCCESS] Successfully scraped image for Jana Shokr
+[2026-01-18 03:53:42] [INFO] [24/1604] Processing: Laura Chriqui
+[2026-01-18 03:53:42] [INFO] Navigating to profile: Laura Chriqui
+[2026-01-18 03:53:48] [INFO] Scrolled 306px to trigger lazy-load
+[2026-01-18 03:53:48] [SUCCESS] Successfully scraped image for Laura Chriqui
+[2026-01-18 03:53:51] [INFO] [25/1604] Processing: John Bittencourt
+[2026-01-18 03:53:51] [INFO] Navigating to profile: John Bittencourt
+[2026-01-18 03:53:56] [INFO] Scrolled 381px to trigger lazy-load
+[2026-01-18 03:53:56] [SUCCESS] Successfully scraped image for John Bittencourt
+[2026-01-18 03:53:56] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:53:59] [INFO] [26/1604] Processing: Leyla Assabghy
+[2026-01-18 03:53:59] [INFO] Navigating to profile: Leyla Assabghy
+[2026-01-18 03:54:05] [INFO] Scrolled 282px to trigger lazy-load
+[2026-01-18 03:54:05] [SUCCESS] Successfully scraped image for Leyla Assabghy
+[2026-01-18 03:54:08] [INFO] [27/1604] Processing: Francesca Pucci Daniele
+[2026-01-18 03:54:08] [INFO] Navigating to profile: Francesca Pucci Daniele
+[2026-01-18 03:54:13] [INFO] Scrolled 251px to trigger lazy-load
+[2026-01-18 03:54:13] [SUCCESS] Successfully scraped image for Francesca Pucci Daniele
+[2026-01-18 03:54:16] [INFO] [28/1604] Processing: Tristan Masciotra
+[2026-01-18 03:54:16] [INFO] Navigating to profile: Tristan Masciotra
+[2026-01-18 03:54:21] [INFO] Scrolled 299px to trigger lazy-load
+[2026-01-18 03:54:21] [SUCCESS] Successfully scraped image for Tristan Masciotra
+[2026-01-18 03:54:25] [INFO] [29/1604] Processing: Joshua Farber
+[2026-01-18 03:54:25] [INFO] Navigating to profile: Joshua Farber
+[2026-01-18 03:54:30] [INFO] Scrolled 307px to trigger lazy-load
+[2026-01-18 03:54:30] [SUCCESS] Successfully scraped image for Joshua Farber
+[2026-01-18 03:54:34] [INFO] [30/1604] Processing: Sreegovind Vineetha
+[2026-01-18 03:54:34] [INFO] Navigating to profile: Sreegovind Vineetha
+[2026-01-18 03:54:40] [INFO] Scrolled 358px to trigger lazy-load
+[2026-01-18 03:54:40] [SUCCESS] Successfully scraped image for Sreegovind Vineetha
+[2026-01-18 03:54:40] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:54:43] [INFO] [31/1604] Processing: Connie Didaskalou
+[2026-01-18 03:54:43] [INFO] Navigating to profile: Connie Didaskalou
+[2026-01-18 03:54:47] [INFO] Scrolled 218px to trigger lazy-load
+[2026-01-18 03:54:47] [SUCCESS] Successfully scraped image for Connie Didaskalou
+[2026-01-18 03:54:51] [INFO] [32/1604] Processing: Emile Eeckhout
+[2026-01-18 03:54:51] [INFO] Navigating to profile: Emile Eeckhout
+[2026-01-18 03:54:56] [INFO] Scrolled 296px to trigger lazy-load
+[2026-01-18 03:54:56] [SUCCESS] Successfully scraped image for Emile Eeckhout
+[2026-01-18 03:54:59] [INFO] [33/1604] Processing: Eric Shi
+[2026-01-18 03:54:59] [INFO] Navigating to profile: Eric Shi
+[2026-01-18 03:55:05] [INFO] Scrolled 248px to trigger lazy-load
+[2026-01-18 03:55:05] [SUCCESS] Successfully scraped image for Eric Shi
+[2026-01-18 03:55:08] [INFO] [34/1604] Processing: Shant Tufenkji
+[2026-01-18 03:55:08] [INFO] Navigating to profile: Shant Tufenkji
+[2026-01-18 03:55:14] [INFO] Scrolled 327px to trigger lazy-load
+[2026-01-18 03:55:14] [SUCCESS] Successfully scraped image for Shant Tufenkji
+[2026-01-18 03:55:17] [INFO] [35/1604] Processing: Gavin Chock-Chiong
+[2026-01-18 03:55:17] [INFO] Navigating to profile: Gavin Chock-Chiong
+[2026-01-18 03:55:23] [INFO] Scrolled 373px to trigger lazy-load
+[2026-01-18 03:55:23] [SUCCESS] Successfully scraped image for Gavin Chock-Chiong
+[2026-01-18 03:55:23] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:55:26] [INFO] [36/1604] Processing: Matthew Bard
+[2026-01-18 03:55:26] [INFO] Navigating to profile: Matthew Bard
+[2026-01-18 03:55:32] [INFO] Scrolled 384px to trigger lazy-load
+[2026-01-18 03:55:32] [SUCCESS] Successfully scraped image for Matthew Bard
+[2026-01-18 03:55:34] [INFO] [37/1604] Processing: Samyar Rafatzand
+[2026-01-18 03:55:34] [INFO] Navigating to profile: Samyar Rafatzand
+[2026-01-18 03:55:39] [INFO] Scrolled 398px to trigger lazy-load
+[2026-01-18 03:55:39] [SUCCESS] Successfully scraped image for Samyar Rafatzand
+[2026-01-18 03:55:42] [INFO] [38/1604] Processing: Yannick Bensimon
+[2026-01-18 03:55:42] [INFO] Navigating to profile: Yannick Bensimon
+[2026-01-18 03:55:46] [INFO] Scrolled 364px to trigger lazy-load
+[2026-01-18 03:55:46] [SUCCESS] Successfully scraped image for Yannick Bensimon
+[2026-01-18 03:55:50] [INFO] [39/1604] Processing: Youcef Ounissi
+[2026-01-18 03:55:50] [INFO] Navigating to profile: Youcef Ounissi
+[2026-01-18 03:55:54] [INFO] Scrolled 291px to trigger lazy-load
+[2026-01-18 03:55:54] [SUCCESS] Successfully scraped image for Youcef Ounissi
+[2026-01-18 03:55:57] [INFO] [40/1604] Processing: Elisabeth De Stoop
+[2026-01-18 03:55:57] [INFO] Navigating to profile: Elisabeth De Stoop
+[2026-01-18 03:56:03] [INFO] Scrolled 294px to trigger lazy-load
+[2026-01-18 03:56:03] [SUCCESS] Successfully scraped image for Elisabeth De Stoop
+[2026-01-18 03:56:03] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:56:07] [INFO] [41/1604] Processing: Elaine Wang
+[2026-01-18 03:56:07] [INFO] Navigating to profile: Elaine Wang
+[2026-01-18 03:56:13] [INFO] Scrolled 337px to trigger lazy-load
+[2026-01-18 03:56:13] [SUCCESS] Successfully scraped image for Elaine Wang
+[2026-01-18 03:56:16] [INFO] [42/1604] Processing: Charlotte Di Paolo
+[2026-01-18 03:56:16] [INFO] Navigating to profile: Charlotte Di Paolo
+[2026-01-18 03:56:21] [INFO] Scrolled 251px to trigger lazy-load
+[2026-01-18 03:56:21] [SUCCESS] Successfully scraped image for Charlotte Di Paolo
+[2026-01-18 03:56:25] [INFO] [43/1604] Processing: Larry Meng
+[2026-01-18 03:56:25] [INFO] Navigating to profile: Larry Meng
+[2026-01-18 03:56:30] [INFO] Scrolled 387px to trigger lazy-load
+[2026-01-18 03:56:30] [SUCCESS] Successfully scraped image for Larry Meng
+[2026-01-18 03:56:32] [INFO] [44/1604] Processing: Jordan D.
+[2026-01-18 03:56:32] [INFO] Navigating to profile: Jordan D.
+[2026-01-18 03:56:38] [INFO] Scrolled 356px to trigger lazy-load
+[2026-01-18 03:56:38] [SUCCESS] Successfully scraped image for Jordan D.
+[2026-01-18 03:56:41] [INFO] [45/1604] Processing: Bohan Zhang
+[2026-01-18 03:56:41] [INFO] Navigating to profile: Bohan Zhang
+[2026-01-18 03:56:47] [INFO] Scrolled 226px to trigger lazy-load
+[2026-01-18 03:56:47] [SUCCESS] Successfully scraped image for Bohan Zhang
+[2026-01-18 03:56:47] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:56:50] [INFO] [46/1604] Processing: Khoi Huynh
+[2026-01-18 03:56:50] [INFO] Navigating to profile: Khoi Huynh
+[2026-01-18 03:56:54] [INFO] Scrolled 367px to trigger lazy-load
+[2026-01-18 03:56:54] [SUCCESS] Successfully scraped image for Khoi Huynh
+[2026-01-18 03:56:58] [INFO] [47/1604] Processing: Hilla Abehsera
+[2026-01-18 03:56:58] [INFO] Navigating to profile: Hilla Abehsera
+[2026-01-18 03:57:04] [INFO] Scrolled 268px to trigger lazy-load
+[2026-01-18 03:57:04] [SUCCESS] Successfully scraped image for Hilla Abehsera
+[2026-01-18 03:57:07] [INFO] [48/1604] Processing: Aiden Benzur
+[2026-01-18 03:57:07] [INFO] Navigating to profile: Aiden Benzur
+[2026-01-18 03:57:12] [INFO] Scrolled 227px to trigger lazy-load
+[2026-01-18 03:57:12] [SUCCESS] Successfully scraped image for Aiden Benzur
+[2026-01-18 03:57:15] [INFO] [49/1604] Processing: Esteban Rousseau
+[2026-01-18 03:57:15] [INFO] Navigating to profile: Esteban Rousseau
+[2026-01-18 03:57:21] [INFO] Scrolled 272px to trigger lazy-load
+[2026-01-18 03:57:21] [SUCCESS] Successfully scraped image for Esteban Rousseau
+[2026-01-18 03:57:23] [INFO] [50/1604] Processing: Jonathan Pham
+[2026-01-18 03:57:23] [INFO] Navigating to profile: Jonathan Pham
+[2026-01-18 03:57:28] [INFO] Scrolled 353px to trigger lazy-load
+[2026-01-18 03:57:28] [SUCCESS] Successfully scraped image for Jonathan Pham
+[2026-01-18 03:57:28] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:57:32] [INFO] [51/1604] Processing: Paipai Chen
+[2026-01-18 03:57:32] [INFO] Navigating to profile: Paipai Chen
+[2026-01-18 03:57:38] [INFO] Scrolled 291px to trigger lazy-load
+[2026-01-18 03:57:38] [SUCCESS] Successfully scraped image for Paipai Chen
+[2026-01-18 03:57:41] [INFO] [52/1604] Processing: Alexandra Muravetchi
+[2026-01-18 03:57:41] [INFO] Navigating to profile: Alexandra Muravetchi
+[2026-01-18 03:57:46] [INFO] Scrolled 256px to trigger lazy-load
+[2026-01-18 03:57:46] [SUCCESS] Successfully scraped image for Alexandra Muravetchi
+[2026-01-18 03:57:48] [INFO] [53/1604] Processing: Andre Floroiu
+[2026-01-18 03:57:48] [INFO] Navigating to profile: Andre Floroiu
+[2026-01-18 03:57:54] [INFO] Scrolled 232px to trigger lazy-load
+[2026-01-18 03:57:54] [SUCCESS] Successfully scraped image for Andre Floroiu
+[2026-01-18 03:57:57] [INFO] [54/1604] Processing: Yehuda Dahan
+[2026-01-18 03:57:57] [INFO] Navigating to profile: Yehuda Dahan
+[2026-01-18 03:58:04] [INFO] Scrolled 248px to trigger lazy-load
+[2026-01-18 03:58:04] [SUCCESS] Successfully scraped image for Yehuda Dahan
+[2026-01-18 03:58:07] [INFO] [55/1604] Processing: Erica Mastromonaco
+[2026-01-18 03:58:07] [INFO] Navigating to profile: Erica Mastromonaco
+[2026-01-18 03:58:13] [INFO] Scrolled 400px to trigger lazy-load
+[2026-01-18 03:58:13] [SUCCESS] Successfully scraped image for Erica Mastromonaco
+[2026-01-18 03:58:13] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:58:17] [INFO] [56/1604] Processing: Joey Morselli
+[2026-01-18 03:58:17] [INFO] Navigating to profile: Joey Morselli
+[2026-01-18 03:58:22] [INFO] Scrolled 253px to trigger lazy-load
+[2026-01-18 03:58:22] [SUCCESS] Successfully scraped image for Joey Morselli
+[2026-01-18 03:58:25] [INFO] [57/1604] Processing: Mahmudul Hasan
+[2026-01-18 03:58:25] [INFO] Navigating to profile: Mahmudul Hasan
+[2026-01-18 03:58:31] [INFO] Scrolled 375px to trigger lazy-load
+[2026-01-18 03:58:31] [SUCCESS] Successfully scraped image for Mahmudul Hasan
+[2026-01-18 03:58:34] [INFO] [58/1604] Processing: Rawan Alhashemi
+[2026-01-18 03:58:34] [INFO] Navigating to profile: Rawan Alhashemi
+[2026-01-18 03:58:39] [INFO] Scrolled 215px to trigger lazy-load
+[2026-01-18 03:58:39] [SUCCESS] Successfully scraped image for Rawan Alhashemi
+[2026-01-18 03:58:42] [INFO] [59/1604] Processing: Alex Jurak
+[2026-01-18 03:58:42] [INFO] Navigating to profile: Alex Jurak
+[2026-01-18 03:58:47] [INFO] Scrolled 369px to trigger lazy-load
+[2026-01-18 03:58:47] [SUCCESS] Successfully scraped image for Alex Jurak
+[2026-01-18 03:58:50] [INFO] [60/1604] Processing: Fiona Zhen
+[2026-01-18 03:58:50] [INFO] Navigating to profile: Fiona Zhen
+[2026-01-18 03:58:54] [INFO] Scrolled 353px to trigger lazy-load
+[2026-01-18 03:58:54] [SUCCESS] Successfully scraped image for Fiona Zhen
+[2026-01-18 03:58:54] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:58:58] [INFO] [61/1604] Processing: Kathleen Yang
+[2026-01-18 03:58:58] [INFO] Navigating to profile: Kathleen Yang
+[2026-01-18 03:59:03] [INFO] Scrolled 319px to trigger lazy-load
+[2026-01-18 03:59:03] [SUCCESS] Successfully scraped image for Kathleen Yang
+[2026-01-18 03:59:05] [INFO] [62/1604] Processing: Charlotte Lebon
+[2026-01-18 03:59:05] [INFO] Navigating to profile: Charlotte Lebon
+[2026-01-18 03:59:11] [INFO] Scrolled 391px to trigger lazy-load
+[2026-01-18 03:59:11] [SUCCESS] Successfully scraped image for Charlotte Lebon
+[2026-01-18 03:59:15] [INFO] [63/1604] Processing: Naomi Charbonneau
+[2026-01-18 03:59:15] [INFO] Navigating to profile: Naomi Charbonneau
+[2026-01-18 03:59:20] [INFO] Scrolled 377px to trigger lazy-load
+[2026-01-18 03:59:20] [SUCCESS] Successfully scraped image for Naomi Charbonneau
+[2026-01-18 03:59:24] [INFO] [64/1604] Processing: Cassandra Polizzi
+[2026-01-18 03:59:24] [INFO] Navigating to profile: Cassandra Polizzi
+[2026-01-18 03:59:29] [INFO] Scrolled 254px to trigger lazy-load
+[2026-01-18 03:59:29] [SUCCESS] Successfully scraped image for Cassandra Polizzi
+[2026-01-18 03:59:31] [INFO] [65/1604] Processing: Lakhdeep J.
+[2026-01-18 03:59:31] [INFO] Navigating to profile: Lakhdeep J.
+[2026-01-18 03:59:36] [INFO] Scrolled 251px to trigger lazy-load
+[2026-01-18 03:59:36] [SUCCESS] Successfully scraped image for Lakhdeep J.
+[2026-01-18 03:59:36] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 03:59:39] [INFO] [66/1604] Processing: Eric Yan
+[2026-01-18 03:59:39] [INFO] Navigating to profile: Eric Yan
+[2026-01-18 03:59:44] [INFO] Scrolled 349px to trigger lazy-load
+[2026-01-18 03:59:44] [SUCCESS] Successfully scraped image for Eric Yan
+[2026-01-18 03:59:47] [INFO] [67/1604] Processing: Celine Li
+[2026-01-18 03:59:47] [INFO] Navigating to profile: Celine Li
+[2026-01-18 03:59:52] [INFO] Scrolled 347px to trigger lazy-load
+[2026-01-18 03:59:53] [SUCCESS] Successfully scraped image for Celine Li
+[2026-01-18 03:59:56] [INFO] [68/1604] Processing: Eric Grigoras
+[2026-01-18 03:59:56] [INFO] Navigating to profile: Eric Grigoras
+[2026-01-18 04:00:03] [INFO] Scrolled 295px to trigger lazy-load
+[2026-01-18 04:00:03] [SUCCESS] Successfully scraped image for Eric Grigoras
+[2026-01-18 04:00:05] [INFO] [69/1604] Processing: Stéphane Bernier
+[2026-01-18 04:00:05] [INFO] Navigating to profile: Stéphane Bernier
+[2026-01-18 04:00:11] [INFO] Scrolled 254px to trigger lazy-load
+[2026-01-18 04:00:11] [SUCCESS] Successfully scraped image for Stéphane Bernier
+[2026-01-18 04:00:14] [INFO] [70/1604] Processing: Rushil Godavarthi
+[2026-01-18 04:00:14] [INFO] Navigating to profile: Rushil Godavarthi
+[2026-01-18 04:00:20] [INFO] Scrolled 397px to trigger lazy-load
+[2026-01-18 04:00:20] [SUCCESS] Successfully scraped image for Rushil Godavarthi
+[2026-01-18 04:00:20] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 04:00:23] [INFO] [71/1604] Processing: Zoya Hanna
+[2026-01-18 04:00:23] [INFO] Navigating to profile: Zoya Hanna
+[2026-01-18 04:00:27] [INFO] Scrolled 357px to trigger lazy-load
+[2026-01-18 04:00:27] [SUCCESS] Successfully scraped image for Zoya Hanna
+[2026-01-18 04:00:30] [INFO] [72/1604] Processing: Kiarash Takhsha
+[2026-01-18 04:00:30] [INFO] Navigating to profile: Kiarash Takhsha
+[2026-01-18 04:00:36] [INFO] Scrolled 229px to trigger lazy-load
+[2026-01-18 04:00:36] [SUCCESS] Successfully scraped image for Kiarash Takhsha
+[2026-01-18 04:00:39] [INFO] [73/1604] Processing: Tanim Chowdhury
+[2026-01-18 04:00:39] [INFO] Navigating to profile: Tanim Chowdhury
+[2026-01-18 04:00:45] [INFO] Scrolled 290px to trigger lazy-load
+[2026-01-18 04:00:45] [SUCCESS] Successfully scraped image for Tanim Chowdhury
+[2026-01-18 04:00:48] [INFO] [74/1604] Processing: Gabriel John Vicol-Teleman
+[2026-01-18 04:00:48] [INFO] Navigating to profile: Gabriel John Vicol-Teleman
+[2026-01-18 04:00:53] [INFO] Scrolled 251px to trigger lazy-load
+[2026-01-18 04:00:53] [SUCCESS] Successfully scraped image for Gabriel John Vicol-Teleman
+[2026-01-18 04:00:57] [INFO] [75/1604] Processing: Makram Anthony Kerbage
+[2026-01-18 04:00:57] [INFO] Navigating to profile: Makram Anthony Kerbage
+[2026-01-18 04:01:03] [INFO] Scrolled 370px to trigger lazy-load
+[2026-01-18 04:01:03] [SUCCESS] Successfully scraped image for Makram Anthony Kerbage
+[2026-01-18 04:01:03] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 04:01:06] [INFO] [76/1604] Processing: Ethan Shing
+[2026-01-18 04:01:06] [INFO] Navigating to profile: Ethan Shing
+[2026-01-18 04:01:13] [INFO] Scrolled 235px to trigger lazy-load
+[2026-01-18 04:01:13] [SUCCESS] Successfully scraped image for Ethan Shing
+[2026-01-18 04:01:16] [INFO] [77/1604] Processing: Dongtai Huang
+[2026-01-18 04:01:16] [INFO] Navigating to profile: Dongtai Huang
+[2026-01-18 04:01:21] [INFO] Scrolled 360px to trigger lazy-load
+[2026-01-18 04:01:21] [SUCCESS] Successfully scraped image for Dongtai Huang
+[2026-01-18 04:01:25] [INFO] [78/1604] Processing: Vincent Dinh-Vien Duong
+[2026-01-18 04:01:25] [INFO] Navigating to profile: Vincent Dinh-Vien Duong
+[2026-01-18 04:01:31] [INFO] Scrolled 264px to trigger lazy-load
+[2026-01-18 04:01:31] [SUCCESS] Successfully scraped image for Vincent Dinh-Vien Duong
+[2026-01-18 04:01:34] [INFO] [79/1604] Processing: Joanna M. Caballero, PMP
+[2026-01-18 04:01:34] [INFO] Navigating to profile: Joanna M. Caballero, PMP
+[2026-01-18 04:01:39] [INFO] Scrolled 297px to trigger lazy-load
+[2026-01-18 04:01:39] [SUCCESS] Successfully scraped image for Joanna M. Caballero, PMP
+[2026-01-18 04:01:42] [INFO] [80/1604] Processing: Liurui Xu
+[2026-01-18 04:01:42] [INFO] Navigating to profile: Liurui Xu
+[2026-01-18 04:01:47] [INFO] Scrolled 281px to trigger lazy-load
+[2026-01-18 04:02:02] [ERROR] Failed to scrape Liurui Xu: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:02:02] [WARNING] Retrying Liurui Xu (attempt 1/2)
+[2026-01-18 04:02:06] [INFO] Navigating to profile: Liurui Xu
+[2026-01-18 04:02:11] [INFO] Scrolled 283px to trigger lazy-load
+[2026-01-18 04:02:26] [ERROR] Failed to scrape Liurui Xu: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:02:26] [WARNING] Retrying Liurui Xu (attempt 2/2)
+[2026-01-18 04:02:28] [INFO] Navigating to profile: Liurui Xu
+[2026-01-18 04:02:33] [INFO] Scrolled 274px to trigger lazy-load
+[2026-01-18 04:02:48] [ERROR] Failed to scrape Liurui Xu: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:02:48] [WARNING] Consecutive failures: 1/3
+[2026-01-18 04:02:48] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 04:02:51] [INFO] [81/1604] Processing: Laszlo MacCallum
+[2026-01-18 04:02:51] [INFO] Navigating to profile: Laszlo MacCallum
+[2026-01-18 04:02:56] [INFO] Scrolled 218px to trigger lazy-load
+[2026-01-18 04:03:11] [ERROR] Failed to scrape Laszlo MacCallum: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:03:11] [WARNING] Retrying Laszlo MacCallum (attempt 1/2)
+[2026-01-18 04:03:15] [INFO] Navigating to profile: Laszlo MacCallum
+[2026-01-18 04:03:19] [INFO] Scrolled 317px to trigger lazy-load
+[2026-01-18 04:03:35] [ERROR] Failed to scrape Laszlo MacCallum: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:03:35] [WARNING] Retrying Laszlo MacCallum (attempt 2/2)
+[2026-01-18 04:03:39] [INFO] Navigating to profile: Laszlo MacCallum
+[2026-01-18 04:03:44] [INFO] Scrolled 372px to trigger lazy-load
+[2026-01-18 04:03:59] [ERROR] Failed to scrape Laszlo MacCallum: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:03:59] [WARNING] Consecutive failures: 2/3
+[2026-01-18 04:04:02] [INFO] [82/1604] Processing: Romy Nissan
+[2026-01-18 04:04:02] [INFO] Navigating to profile: Romy Nissan
+[2026-01-18 04:04:06] [INFO] Scrolled 232px to trigger lazy-load
+[2026-01-18 04:04:22] [ERROR] Failed to scrape Romy Nissan: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:04:22] [WARNING] Retrying Romy Nissan (attempt 1/2)
+[2026-01-18 04:04:24] [INFO] Navigating to profile: Romy Nissan
+[2026-01-18 04:04:28] [INFO] Scrolled 336px to trigger lazy-load
+[2026-01-18 04:04:43] [ERROR] Failed to scrape Romy Nissan: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:04:43] [WARNING] Retrying Romy Nissan (attempt 2/2)
+[2026-01-18 04:04:46] [INFO] Navigating to profile: Romy Nissan
+[2026-01-18 04:04:51] [INFO] Scrolled 325px to trigger lazy-load
+[2026-01-18 04:05:07] [ERROR] Failed to scrape Romy Nissan: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x00000001014b6068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x00000001014acd1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100ecdccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100f1f6b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100f1f9c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f6ff74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f6d33a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100f11fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100f12c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x0000000101473011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x0000000101477460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x000000010144e023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x0000000101477ed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x000000010143cf01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101499a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101499c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x00000001014ac91c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:05:07] [WARNING] Consecutive failures: 3/3
+[2026-01-18 04:05:09] [INFO] [83/1604] Processing: Anthony Tanaka Messier
+[2026-01-18 04:05:09] [WARNING] Detected 3 consecutive failures - triggering reset
+[2026-01-18 04:05:09] [SUCCESS] Saved checkpoint: 2 records
+[2026-01-18 04:05:09] [WARNING] Resetting driver and re-logging in...
+[2026-01-18 04:05:16] [INFO] Navigating to LinkedIn login...
+[2026-01-18 04:05:16] [INFO] Entering credentials...
+[2026-01-18 04:05:23] [SUCCESS] Driver reset successful (Reset #1)
+[2026-01-18 04:05:27] [INFO] Navigating to profile: Anthony Tanaka Messier
+[2026-01-18 04:05:31] [INFO] Scrolled 265px to trigger lazy-load
+[2026-01-18 04:05:45] [WARNING] Script interrupted by user
+[2026-01-18 04:05:45] [INFO] Total resets performed: 1
+[2026-01-18 04:05:45] [INFO] Closing browser...
+[2026-01-18 04:05:45] [INFO] === Scraper Finished ===
+[2026-01-18 04:11:05] [INFO] === LinkedIn Scraper Started ===
+[2026-01-18 04:11:08] [INFO] Starting initial login...
+[2026-01-18 04:11:15] [INFO] [1/1604] Processing: Riya Sharma
+[2026-01-18 04:11:15] [INFO] Navigating to profile: Riya Sharma
+[2026-01-18 04:11:35] [ERROR] Failed to scrape Riya Sharma: Message: 
+Stacktrace:
+0   undetected_chromedriver             0x000000010145d068 undetected_chromedriver + 6631528
+1   undetected_chromedriver             0x0000000101453d1a undetected_chromedriver + 6593818
+2   undetected_chromedriver             0x0000000100e74ccb undetected_chromedriver + 437451
+3   undetected_chromedriver             0x0000000100ec66b0 undetected_chromedriver + 771760
+4   undetected_chromedriver             0x0000000100ec69c1 undetected_chromedriver + 772545
+5   undetected_chromedriver             0x0000000100f16f74 undetected_chromedriver + 1101684
+6   undetected_chromedriver             0x0000000100f1433a undetected_chromedriver + 1090362
+7   undetected_chromedriver             0x0000000100eb8fb7 undetected_chromedriver + 716727
+8   undetected_chromedriver             0x0000000100eb9c81 undetected_chromedriver + 720001
+9   undetected_chromedriver             0x000000010141a011 undetected_chromedriver + 6357009
+10  undetected_chromedriver             0x000000010141e460 undetected_chromedriver + 6374496
+11  undetected_chromedriver             0x00000001013f5023 undetected_chromedriver + 6205475
+12  undetected_chromedriver             0x000000010141eed5 undetected_chromedriver + 6377173
+13  undetected_chromedriver             0x00000001013e3f01 undetected_chromedriver + 6135553
+14  undetected_chromedriver             0x0000000101440a98 undetected_chromedriver + 6515352
+15  undetected_chromedriver             0x0000000101440c53 undetected_chromedriver + 6515795
+16  undetected_chromedriver             0x000000010145391c undetected_chromedriver + 6592796
+17  libsystem_pthread.dylib             0x00007ff813e2ee4d _pthread_start + 115
+18  libsystem_pthread.dylib             0x00007ff813e2a857 thread_start + 15
+
+[2026-01-18 04:11:35] [WARNING] Retrying Riya Sharma (attempt 1)
+[2026-01-18 04:11:38] [INFO] Navigating to profile: Riya Sharma
+[2026-01-18 04:11:41] [WARNING] Script interrupted by user
+[2026-01-18 04:11:41] [INFO] === Scraper Finished ===
+[2026-01-18 07:45:25] [INFO] === LinkedIn Scraper Started ===
+[2026-01-18 07:45:28] [INFO] Starting initial login...
+[2026-01-18 07:45:35] [INFO] [1/1604] Processing: Riya Sharma
+[2026-01-18 07:45:35] [INFO] Navigating to profile: Riya Sharma
+[2026-01-18 07:45:41] [SUCCESS] Successfully scraped image for Riya Sharma
+[2026-01-18 07:45:44] [INFO] [2/1604] Processing: Olivia Diamantopoulos
+[2026-01-18 07:45:44] [INFO] Navigating to profile: Olivia Diamantopoulos
+[2026-01-18 07:45:51] [SUCCESS] Successfully scraped image for Olivia Diamantopoulos
+[2026-01-18 07:45:54] [INFO] [3/1604] Processing: Marilena Sahlas-Roy
+[2026-01-18 07:45:54] [INFO] Navigating to profile: Marilena Sahlas-Roy
+[2026-01-18 07:45:58] [SUCCESS] Successfully scraped image for Marilena Sahlas-Roy
+[2026-01-18 07:46:00] [INFO] [4/1604] Processing: Cyrus Fung
+[2026-01-18 07:46:00] [INFO] Navigating to profile: Cyrus Fung
+[2026-01-18 07:46:06] [SUCCESS] Successfully scraped image for Cyrus Fung
+[2026-01-18 07:46:09] [INFO] [5/1604] Processing: Rama El Kebbi
+[2026-01-18 07:46:09] [INFO] Navigating to profile: Rama El Kebbi
+[2026-01-18 07:46:14] [SUCCESS] Successfully scraped image for Rama El Kebbi
+[2026-01-18 07:46:14] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:46:17] [INFO] [6/1604] Processing: Kelly Zhong
+[2026-01-18 07:46:17] [INFO] Navigating to profile: Kelly Zhong
+[2026-01-18 07:46:22] [SUCCESS] Successfully scraped image for Kelly Zhong
+[2026-01-18 07:46:26] [INFO] [7/1604] Processing: Maryam Jabbari
+[2026-01-18 07:46:26] [INFO] Navigating to profile: Maryam Jabbari
+[2026-01-18 07:46:32] [SUCCESS] Successfully scraped image for Maryam Jabbari
+[2026-01-18 07:46:34] [INFO] [8/1604] Processing: Isabella Tortolano
+[2026-01-18 07:46:34] [INFO] Navigating to profile: Isabella Tortolano
+[2026-01-18 07:46:40] [SUCCESS] Successfully scraped image for Isabella Tortolano
+[2026-01-18 07:46:44] [INFO] [9/1604] Processing: Setareh Manavi-Nameq
+[2026-01-18 07:46:44] [INFO] Navigating to profile: Setareh Manavi-Nameq
+[2026-01-18 07:46:50] [SUCCESS] Successfully scraped image for Setareh Manavi-Nameq
+[2026-01-18 07:46:54] [INFO] [10/1604] Processing: Raffaele Calabrese
+[2026-01-18 07:46:54] [INFO] Navigating to profile: Raffaele Calabrese
+[2026-01-18 07:46:59] [SUCCESS] Successfully scraped image for Raffaele Calabrese
+[2026-01-18 07:46:59] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:47:03] [INFO] [11/1604] Processing: Catherine C.
+[2026-01-18 07:47:03] [INFO] Navigating to profile: Catherine C.
+[2026-01-18 07:47:08] [SUCCESS] Successfully scraped image for Catherine C.
+[2026-01-18 07:47:12] [INFO] [12/1604] Processing: Zayden Kung'u
+[2026-01-18 07:47:12] [INFO] Navigating to profile: Zayden Kung'u
+[2026-01-18 07:47:18] [SUCCESS] Successfully scraped image for Zayden Kung'u
+[2026-01-18 07:47:20] [INFO] [13/1604] Processing: Livia Poliquin
+[2026-01-18 07:47:20] [INFO] Navigating to profile: Livia Poliquin
+[2026-01-18 07:47:27] [SUCCESS] Successfully scraped image for Livia Poliquin
+[2026-01-18 07:47:30] [INFO] [14/1604] Processing: Sofia Cauchy
+[2026-01-18 07:47:30] [INFO] Navigating to profile: Sofia Cauchy
+[2026-01-18 07:47:35] [SUCCESS] Successfully scraped image for Sofia Cauchy
+[2026-01-18 07:47:37] [INFO] [15/1604] Processing: Louis Landreau
+[2026-01-18 07:47:37] [INFO] Navigating to profile: Louis Landreau
+[2026-01-18 07:47:42] [SUCCESS] Successfully scraped image for Louis Landreau
+[2026-01-18 07:47:42] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:47:45] [INFO] [16/1604] Processing: Patrice Légaré
+[2026-01-18 07:47:45] [INFO] Navigating to profile: Patrice Légaré
+[2026-01-18 07:47:50] [SUCCESS] Successfully scraped image for Patrice Légaré
+[2026-01-18 07:47:53] [INFO] [17/1604] Processing: Angelica Tiseo
+[2026-01-18 07:47:53] [INFO] Navigating to profile: Angelica Tiseo
+[2026-01-18 07:47:57] [SUCCESS] Successfully scraped image for Angelica Tiseo
+[2026-01-18 07:48:00] [INFO] [18/1604] Processing: Léo Dansereau
+[2026-01-18 07:48:00] [INFO] Navigating to profile: Léo Dansereau
+[2026-01-18 07:48:06] [SUCCESS] Successfully scraped image for Léo Dansereau
+[2026-01-18 07:48:08] [INFO] [19/1604] Processing: Alessia Rossi
+[2026-01-18 07:48:08] [INFO] Navigating to profile: Alessia Rossi
+[2026-01-18 07:48:14] [SUCCESS] Successfully scraped image for Alessia Rossi
+[2026-01-18 07:48:17] [INFO] [20/1604] Processing: Olivia Wood
+[2026-01-18 07:48:17] [INFO] Navigating to profile: Olivia Wood
+[2026-01-18 07:48:22] [SUCCESS] Successfully scraped image for Olivia Wood
+[2026-01-18 07:48:22] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:48:24] [INFO] [21/1604] Processing: Ludovic Lim Ah Tock
+[2026-01-18 07:48:24] [INFO] Navigating to profile: Ludovic Lim Ah Tock
+[2026-01-18 07:48:29] [SUCCESS] Successfully scraped image for Ludovic Lim Ah Tock
+[2026-01-18 07:48:31] [INFO] [22/1604] Processing: Eddy Mashal
+[2026-01-18 07:48:31] [INFO] Navigating to profile: Eddy Mashal
+[2026-01-18 07:48:36] [SUCCESS] Successfully scraped image for Eddy Mashal
+[2026-01-18 07:48:39] [INFO] [23/1604] Processing: Jana Shokr
+[2026-01-18 07:48:39] [INFO] Navigating to profile: Jana Shokr
+[2026-01-18 07:48:45] [SUCCESS] Successfully scraped image for Jana Shokr
+[2026-01-18 07:48:49] [INFO] [24/1604] Processing: Laura Chriqui
+[2026-01-18 07:48:49] [INFO] Navigating to profile: Laura Chriqui
+[2026-01-18 07:48:53] [SUCCESS] Successfully scraped image for Laura Chriqui
+[2026-01-18 07:48:56] [INFO] [25/1604] Processing: John Bittencourt
+[2026-01-18 07:48:56] [INFO] Navigating to profile: John Bittencourt
+[2026-01-18 07:49:01] [SUCCESS] Successfully scraped image for John Bittencourt
+[2026-01-18 07:49:01] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:49:03] [INFO] [26/1604] Processing: Leyla Assabghy
+[2026-01-18 07:49:03] [INFO] Navigating to profile: Leyla Assabghy
+[2026-01-18 07:49:10] [SUCCESS] Successfully scraped image for Leyla Assabghy
+[2026-01-18 07:49:13] [INFO] [27/1604] Processing: Francesca Pucci Daniele
+[2026-01-18 07:49:13] [INFO] Navigating to profile: Francesca Pucci Daniele
+[2026-01-18 07:49:20] [SUCCESS] Successfully scraped image for Francesca Pucci Daniele
+[2026-01-18 07:49:22] [INFO] [28/1604] Processing: Tristan Masciotra
+[2026-01-18 07:49:22] [INFO] Navigating to profile: Tristan Masciotra
+[2026-01-18 07:49:28] [SUCCESS] Successfully scraped image for Tristan Masciotra
+[2026-01-18 07:49:30] [INFO] [29/1604] Processing: Joshua Farber
+[2026-01-18 07:49:30] [INFO] Navigating to profile: Joshua Farber
+[2026-01-18 07:49:36] [SUCCESS] Successfully scraped image for Joshua Farber
+[2026-01-18 07:49:39] [INFO] [30/1604] Processing: Sreegovind Vineetha
+[2026-01-18 07:49:39] [INFO] Navigating to profile: Sreegovind Vineetha
+[2026-01-18 07:49:45] [SUCCESS] Successfully scraped image for Sreegovind Vineetha
+[2026-01-18 07:49:45] [SUCCESS] Saved checkpoint: 5 records
+[2026-01-18 07:49:48] [INFO] [31/1604] Processing: Connie Didaskalou
+[2026-01-18 07:49:48] [INFO] Navigating to profile: Connie Didaskalou
+[2026-01-18 07:50:00] [SUCCESS] Successfully scraped image for Connie Didaskalou
+[2026-01-18 07:50:02] [INFO] [32/1604] Processing: Emile Eeckhout
+[2026-01-18 07:50:02] [INFO] Navigating to profile: Emile Eeckhout
+[2026-01-18 07:52:02] [ERROR] Failed to scrape Emile Eeckhout: HTTPConnectionPool(host='localhost', port=55500): Read timed out. (read timeout=120)
+[2026-01-18 07:52:02] [WARNING] Retrying Emile Eeckhout (attempt 1)
+[2026-01-18 07:52:05] [INFO] Navigating to profile: Emile Eeckhout
+[2026-01-18 07:54:05] [ERROR] Failed to scrape Emile Eeckhout: HTTPConnectionPool(host='localhost', port=55500): Read timed out. (read timeout=120)
+[2026-01-18 07:54:05] [WARNING] Retrying Emile Eeckhout (attempt 2)
+[2026-01-18 07:54:09] [INFO] Navigating to profile: Emile Eeckhout
+[2026-01-18 07:56:09] [ERROR] Failed to scrape Emile Eeckhout: HTTPConnectionPool(host='localhost', port=55500): Read timed out. (read timeout=120)
+[2026-01-18 07:56:12] [INFO] [33/1604] Processing: Eric Shi
+[2026-01-18 07:56:12] [INFO] Navigating to profile: Eric Shi
+[2026-01-18 07:57:29] [WARNING] Script interrupted by user
+[2026-01-18 07:57:29] [SUCCESS] Saved checkpoint: 2 records
+[2026-01-18 07:57:30] [INFO] === Scraper Finished ===

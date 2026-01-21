@@ -1,0 +1,1 @@
+IOS app sends FACE EMBEDDING as POST to API (512-dimensional vector, Float32) -> API recieves FACE EMBEDDING -> figure out who it is -> gets their linkedin URL -> scraping process -> gemini summarizer as sting -> API returns string back to ios app to output

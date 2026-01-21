@@ -1,0 +1,56 @@
+{
+  "scraped_at": "2026-01-18 10:10:53",
+  "url": "https://www.linkedin.com/in/khaled-boubekeur/",
+  "name": "Khaled Boubekeur",
+  "headline": "SDE @ MDA Space",
+  "about": "My passion for continuous learning motivates me to stay at the forefront of technology and always seek for knowledge to make a meaningful impact in the tech world.",
+  "experience": [
+    {
+      "title": "MDA Space",
+      "company": "1 yr",
+      "duration": "Aug 2025 - Dec 2025 · 5 mos"
+    },
+    {
+      "title": "SDE",
+      "company": "Aug 2025 - Dec 2025",
+      "duration": "Aug 2025 - Dec 2025 · 5 mos"
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Internship",
+      "duration": "Jan 2025 - Aug 2025 · 8 mos"
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Stealth Startup",
+      "duration": "May 2025 - Aug 2025 · 4 mos"
+    },
+    {
+      "title": "Machine Learning Research Assistant",
+      "company": "McGill University",
+      "duration": "May 2024 - May 2025 · 1 yr 1 mo"
+    },
+    {
+      "title": "Machine Learning Developer",
+      "company": "McGill Biomechanics Club",
+      "duration": "Sep 2024 - Apr 2025 · 8 mos"
+    },
+    {
+      "title": "Software Developer",
+      "company": "McGill AI Lab",
+      "duration": "Aug 2024 - Apr 2025 · 9 mos"
+    }
+  ],
+  "education": [
+    {
+      "school": "McGill University",
+      "degree": "Bachelor of Science - BS, Mathematics and Computer Science",
+      "years": "2023 - Apr 2027"
+    },
+    {
+      "school": "CEGEP - John Abbott College",
+      "degree": "DEC, Science",
+      "years": "Aug 2021 - May 2023"
+    }
+  ]
+}
